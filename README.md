@@ -68,3 +68,7 @@ An excellent introduction to using SQL to identify patterns and anomalies in dat
 
 The self-described "Cyber Swiss Army Knife", CyberChef is an excellent web tool to chain together different procedures for tasks to decode, translate, or otherwise manipulate data without whipping up a standalone script. Very useful for analyzing snippets of data.
 
+**[SIEMBench](https://siembench.com)**
+
+A free, client-side toolkit and Windows Event ID reference built for SOC analysts. Useful during triage and detection engineering, providing ready-to-use Splunk SPL, Microsoft Sentinel KQL, and PowerShell queries alongside browser-based security utilities without requiring a login or sending data to a server.
+
